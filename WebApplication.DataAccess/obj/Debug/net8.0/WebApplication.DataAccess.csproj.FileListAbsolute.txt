@@ -1,0 +1,14 @@
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\bin\Debug\net8.0\WebApplication.DataAccess.deps.json
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\bin\Debug\net8.0\WebApplication.DataAccess.runtimeconfig.json
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\bin\Debug\net8.0\WebApplication.DataAccess.dll
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\bin\Debug\net8.0\WebApplication.DataAccess.pdb
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\obj\Debug\net8.0\WebApplication.DataAccess.csproj.AssemblyReference.cache
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\obj\Debug\net8.0\WebApplication.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\obj\Debug\net8.0\WebApplication.DataAccess.AssemblyInfoInputs.cache
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\obj\Debug\net8.0\WebApplication.DataAccess.AssemblyInfo.cs
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\obj\Debug\net8.0\WebApplication.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\obj\Debug\net8.0\WebApplication.DataAccess.dll
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\obj\Debug\net8.0\refint\WebApplication.DataAccess.dll
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\obj\Debug\net8.0\WebApplication.DataAccess.pdb
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\obj\Debug\net8.0\WebApplication.DataAccess.genruntimeconfig.cache
+C:\Users\ggtay\Documents\SUPDEVINCI\EvaBACKEND-AlixTheo\WebApplication\WebApplication.DataAccess\obj\Debug\net8.0\ref\WebApplication.DataAccess.dll
